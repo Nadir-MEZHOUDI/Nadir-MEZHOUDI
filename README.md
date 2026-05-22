@@ -73,12 +73,14 @@ Senior .NET Full Stack Developer and Pharmacist based in **Algeria**, combining 
 
 | Project | Description | Status |
 | ------- | ----------- | ------ |
+| **SmartPharm Platform** | Multi-tenant SaaS platform for pharmacy management: tenant provisioning, subscriptions, and admin portal. | [🌐 Live](https://www.smartpharm.cc) |
 | **SmartPharm POS** | Full-featured pharmacy management system with POS, inventory control, supplier management, and financial reporting. | 🔒 Private |
 | **CHIFA.Pro** | Compliance-ready pharmacy software integrating with Algeria's national CHIFA health insurance system. | 🔒 Private |
 | **OrdoMill** | Digital prescription management system for clinics — handles issuance, tracking, and patient history. | 🔒 Private |
 | **PharmaCalc** | Specialized calculation tool for pharmacists covering dosage, dilutions, and compounding formulas. | 🔒 Private |
 | **A3lam** | Digital media and news platform serving Arabic-speaking audiences. | [🌐 Live](https://www.A3lam.me) |
 | **Modawana** | Digital publishing platform for Arabic writers and content creators. | [🌐 Live](https://www.Modawana.org) |
+| **HHAscenseurs** | Multilingual corporate website for an elevator company with product catalog and lead generation. | [🌐 Live](https://www.hha-dz.org) |
 | **StoreDz** | E-commerce platform tailored for the Algerian market. | 🔒 Private |
 | **YaBunay** | Mobile app delivering Islamic educational stories for children with audio and illustrations. | 🔒 Private |
 | **Maharat** | E-learning platform for professional skills development. | 🔒 Private |
